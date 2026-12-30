@@ -10,7 +10,7 @@ I build local AI systems across hardware stacks, including Apple Silicon, and pu
 
 ## Elsewhere
 
+- [X](https://x.com/grantoverton)
 - [grantoverton.com](https://grantoverton.com)
 - [Hugging Face](https://huggingface.co/grantoverton)
-- [X](https://x.com/grantoverton)
 - [LinkedIn](https://www.linkedin.com/in/grantoverton)
